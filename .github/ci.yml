@@ -4,9 +4,16 @@ on:
     branches:
       - main
 jobs:
-  runs-on: ubuntu-latest
-  steps:
-    - run: echo "Testing out initial ${{ github.event_name }} event"
-    - run: sleep 2
-    - run: echo "Code finalized"
-    - run: echo "Test Submitted 🎉"
+  check-test:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "running all tests"
+      - run: sleep 2
+      - run: echo "tests all done!"
+
+  deploy-app:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "deploying app..."
+      - run: sleep 0.5
+      - run: echo "app deployed success!"

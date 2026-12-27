@@ -1,5 +1,5 @@
 package main
-// literal inclusion
+// literal inclusion, v2
 import (
 	"flag"
 	"fmt"
