@@ -1,6 +1,6 @@
 package main
 // literal inclusion, v4
-// never dookie mind, im a dang idiot
+// never dookie mind, im a dang idiot...
 import (
 	"flag"
 	"fmt"
