@@ -1,0 +1,12 @@
+name: ci
+on: 
+  push:
+    branches:
+      - main
+jobs:
+  runs-on: ubuntu-latest
+  steps:
+    - run: echo "Testing out initial ${{ github.event_name }} event"
+    - run: sleep 2
+    - run: echo "Code finalized"
+    - run: echo "Test Submitted 🎉"
